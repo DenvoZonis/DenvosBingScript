@@ -31,8 +31,8 @@ void mouseClick(int x, int y) {
 }
 
 int main(int argc, char** argv) {
-	cout << "Hello,world!" << endl;
-	cout << argv[0] << endl;
+	//cout << argv[0] << endl;
+	cout << "程序开始执行..." << endl;
 
 	system("start \"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\" https://cn.bing.com");
 	//system("start \"C:\\Program Files(x86)\\Microsoft\\Edge\\Application\\msedge.exe\" https://cn.bing.com");
